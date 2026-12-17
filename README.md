@@ -657,7 +657,7 @@ required to store the detected matching positions.
 
 # Project Structure
 
-    String-Matching-Algorithms/
+    String-and-Matrix-Algorithms/
     |
     |-- KMP.py
     |-- Boyer_Moore.py
