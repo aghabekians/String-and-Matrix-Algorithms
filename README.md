@@ -659,8 +659,8 @@ required to store the detected matching positions.
 
     String-and-Matrix-Algorithms/
     |
-    |-- KMP.py
-    |-- Boyer_Moore.py
+    |-- Knuth–Morris–Pratt.py
+    |-- Boyer-Moore.py
     |-- Matrix_Multiplication.py
     |-- README.md
 
